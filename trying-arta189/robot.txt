@@ -1,0 +1,10 @@
+User-agent: googlebot
+User-agent: google
+User-agent: bingbot
+User-agent: bing
+User-agent: msnbot
+User-agent: slurp
+Allow: /
+User-agent: *
+Disallow: /
+Sitemap: https://trying-arta189-production.up.railway.app/sitemap.xml
